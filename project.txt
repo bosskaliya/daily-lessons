@@ -1,1 +1,2 @@
+Project version 2 from feature branch
 Project version 1
